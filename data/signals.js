@@ -1,23 +1,15 @@
 window.DLM_FASHION_SIGNALS = {
-  "updatedAt": "2026-12-01T15:56:34.083Z",
-  "weather": "서울 4~11℃ 흐름, 주간 최대 강수확률 100%",
-  "exchange": "USD/KRW 1,327원, 1주 전 대비 18.0원 하락",
+  "updatedAt": "2026-12-02T17:24:45.058Z",
+  "weather": "서울 5~10℃ 흐름, 주간 최대 강수확률 100%",
+  "exchange": "USD/KRW 1,327원, 1주 전 대비 17.3원 하락",
   "forecast": [
-    {
-      "date": "2026-12-02",
-      "day": "수",
-      "icon": "🌦️",
-      "max": 11,
-      "min": 2,
-      "rain": 34
-    },
     {
       "date": "2026-12-03",
       "day": "목",
       "icon": "🌧️",
       "max": 10,
       "min": 3,
-      "rain": 92
+      "rain": 100
     },
     {
       "date": "2026-12-04",
@@ -32,7 +24,7 @@ window.DLM_FASHION_SIGNALS = {
       "day": "토",
       "icon": "🌧️",
       "max": 8,
-      "min": 2,
+      "min": 3,
       "rain": 100
     },
     {
@@ -47,17 +39,25 @@ window.DLM_FASHION_SIGNALS = {
       "date": "2026-12-07",
       "day": "월",
       "icon": "🌦️",
-      "max": 13,
+      "max": 11,
       "min": 9,
-      "rain": 79
+      "rain": 75
     },
     {
       "date": "2026-12-08",
       "day": "화",
       "icon": "🌦️",
       "max": 10,
-      "min": 7,
-      "rain": 54
+      "min": 8,
+      "rain": 91
+    },
+    {
+      "date": "2026-12-09",
+      "day": "수",
+      "icon": "🌧️",
+      "max": 8,
+      "min": 5,
+      "rain": 90
     }
   ]
 };
